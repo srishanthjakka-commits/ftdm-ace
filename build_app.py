@@ -17,7 +17,7 @@ data = {
     'questions': js('questions.json'), 'cases': cases, 'talk': js('talking.json'), 'deep': js('deepdives.json'), 'hub': js('hub.json'), 'hits': js('exam_hits.json'), 'econ': js('econ.json'),
 }
 blob = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
-script = '\n'.join(rd('app', f) for f in ['core.js', 'views1.js', 'views2.js', 'views3.js', 'views4.js', 'views5.js', 'boot.js']).replace('</script', '<\\/script')
+script = '\n'.join(rd('app', f) for f in ['core.js', 'views1.js', 'views2.js', 'views3.js', 'views4.js', 'views5.js', 'views6.js', 'boot.js']).replace('</script', '<\\/script')
 
 page = f'''<title>FTDM Ace</title>
 <meta name="claude:viewport-fit-sides" content="cover">

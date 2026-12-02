@@ -62,7 +62,7 @@ function econPIView(x){
   <div class="grid2"><div class="card stack-s"><span class="label">Key points</span>${L(x.key)}</div>
     <div class="card stack-s"><span class="label">In financial services</span>${L(x.fin)}</div></div>
   <div class="card stack-s"><span class="label">Real-world examples</span>${L(x.ex)}<span class="src">Sources are named in brackets. Numbers with a 2026 date change often: re-check them before regionals.</span></div>
-  <div class="card tp"><span class="label">Say it to a judge</span><div class="say">${esc(x.say)}</div><div class="row"><button class="btn sm" data-a="copy" data-t="${esc(x.say)}">${icon('copy')}Copy line</button>${CL.tts?`<button class="btn sm" data-a="speakText" data-t="${esc(x.say)}">${icon('vol')}Hear it</button>`:''}</div></div>
+  <div class="card tp"><span class="label">Say it to a judge</span><div class="say">${esc(x.say)}</div><div class="row"><button class="btn sm" data-a="copy" data-t="${esc(x.say)}">${icon('copy')}Copy line</button>${CL.sample?`<button class="btn sm" data-a="askOpen">${icon('spark')}Ask Claude about this PI</button>`:''}${CL.tts?`<button class="btn sm" data-a="speakText" data-t="${esc(x.say)}">${icon('vol')}Hear it</button>`:''}</div></div>
   <div class="warn-note small"><strong>Trap:</strong> ${esc(x.trap)}</div>
   <div class="card stack"><div class="row between"><h2>Judge questions this PI prepares you for</h2><button class="btn sm" data-a="econJq" data-pool="epi:${x.code}">${icon('mic')}Practice both</button></div>
     <p class="tiny faint">Answer out loud first, then open the strong answer. Structure: Answer → Reason → Example → Tie back to the client.</p>

@@ -50,7 +50,7 @@ function hubSubView(s){
   <div class="grid2"><div class="card stack-s"><span class="label">How it works</span>${L(s.how)}</div>
     <div class="card stack-s"><span class="label">Key numbers</span>${L(s.nums)}<span class="src">Sources are named in brackets. Numbers marked with a 2026 date are time-sensitive: re-check before competing.</span></div></div>
   <div class="card stack-s"><span class="label">Real-world examples</span>${L(s.real)}</div>
-  <div class="card tp"><span class="label">Say it to a judge</span><div class="say">${esc(s.say)}</div><div class="row"><button class="btn sm" data-a="copy" data-t="${esc(s.say)}">${icon('copy')}Copy line</button>${CL.tts?`<button class="btn sm" data-a="speakText" data-t="${esc(s.say)}">${icon('vol')}Hear it</button>`:''}</div></div>
+  <div class="card tp"><span class="label">Say it to a judge</span><div class="say">${esc(s.say)}</div><div class="row"><button class="btn sm" data-a="copy" data-t="${esc(s.say)}">${icon('copy')}Copy line</button>${CL.sample?`<button class="btn sm" data-a="askOpen">${icon('spark')}Ask Claude about this</button>`:''}${CL.tts?`<button class="btn sm" data-a="speakText" data-t="${esc(s.say)}">${icon('vol')}Hear it</button>`:''}</div></div>
   <div class="warn-note small"><strong>Traps:</strong> ${s.traps.map(esc).join(' ')}</div>
   <div class="card stack"><div class="row between"><h2>Judge questions this prepares you for</h2><button class="btn sm" data-a="jqPractice" data-pool="sub:${s.id}">${icon('mic')}Practice all ${s.qs.length}</button></div>
     <p class="tiny faint">Try answering out loud first, then open the strong answer. Structure: Answer → Reason → Example → Tie back to the client.</p>

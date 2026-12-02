@@ -31,7 +31,7 @@ Then ask Claude to republish `ftdm-ace.html` to the same artifact URL.
 | Economics roleplay cases (district format) and 60-second econ drills | `src/cases_d.py`, `src/drills_c.py` |
 | Exam blueprint, scheduling, plan, sync | `app/core.js` |
 | PI deep dives with official sources | `src/deepdives.py` |
-| Screens (charts, deep dives, library in views3; Finance Hub in views4; Econ Lab in views5) | `app/views1.js` … `app/views5.js`, `app/style.css` |
+| Screens (charts, deep dives, library in views3; Finance Hub in views4; Econ Lab in views5; Ask Claude chat in views6) | `app/views1.js` … `app/views6.js`, `app/style.css` |
 
 Blueprint: DECA Guide 2026-27, p. 39 (Finance: district / association / ICDC).
 Rubric and format: DECA Guide 2026-27 pp. 53-54 and the 2026 FTDM district event.

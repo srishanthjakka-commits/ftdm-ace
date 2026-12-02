@@ -21,7 +21,7 @@ const IC = {
 };
 const icon=(n,cls='')=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="${cls}" aria-hidden="true">${IC[n]||''}</svg>`;
 const NAV=[['today','Today'],['learn','Learn'],['cards','Cards'],['exam','Exam'],['roleplay','Roleplay'],['team','Team']];
-const NAV2=[['econ','Econ Lab'],['hub','Finance Hub'],['talk','Talking points'],['playbook','Playbook'],['progress','Progress'],['prefs','Settings']];
+const NAV2=[['ask','Ask Claude'],['econ','Econ Lab'],['hub','Finance Hub'],['talk','Talking points'],['playbook','Playbook'],['progress','Progress'],['prefs','Settings']];
 const NAV_OF={lesson:'learn',pis:'learn',quiz:'exam',mock:'exam',review:'exam',case:'roleplay',drills:'roleplay',judge:'roleplay',judgemode:'roleplay',gen:'roleplay'};
 
 function renderChrome(){

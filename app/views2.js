@@ -265,7 +265,7 @@ function render(){
   if(r.name==='cards' && UI.cardSession && UI.cardSession.deck!==(r.arg||UI.cardSession.deck)) UI.cardSession=null;
   $('#main').innerHTML=fn(r.arg);
   if(key!==lastRoute){ window.scrollTo(0,0); lastRoute=key; setPresence(); }
-  renderChrome(); TIMER.paint();
+  renderChrome(); askFab(); TIMER.paint();
 }
 function rerender(){ const a=document.activeElement; if(a&&$('#main').contains(a)&&(a.tagName==='TEXTAREA'||(a.tagName==='INPUT'&&a.type!=='range'&&a.type!=='checkbox'))){ UI.pending=true; return; } render(); }
 document.addEventListener('focusout',()=>{ if(UI.pending){ UI.pending=false; setTimeout(()=>{ const a=document.activeElement; if(!(a&&(a.tagName==='TEXTAREA'||a.tagName==='INPUT'))) render(); else UI.pending=true; },50); } });
